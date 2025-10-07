@@ -4,7 +4,6 @@
 ### 3. Find your friends!
 
 ## For Developpers
-### 1. [[Setting Up your environment]]
-### 2. [[Launch the servers]]
-### 3. [[SetUp a PostgreSQL DB]]
-
+### [[1. Setting Up your environment]]
+### [[2. Launch the servers]]
+### [[3. SetUp a PostgreSQL DB]]
