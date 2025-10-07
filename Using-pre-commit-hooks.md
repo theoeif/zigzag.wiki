@@ -1,6 +1,6 @@
 ## Description
 
-Pre-commit is a GitHub Hook used to check code sanity before committing.  Our set up currently checks for trailing whitespace in all files or blank lines at the end of files. It also lints Python files with ruff and check security issues with `python-security`.
+Pre-commit is a GitHub Hook used to check code sanity before committing.  Our set up currently checks for trailing whitespace in all files or blank lines at the end of files. It also lints Python files with ruff and check security issues.
 
 ## Usage
 `pre-commit` is a Python package that needs to be installed, for example via `pip` or `pipx`. (I recommend uv).
