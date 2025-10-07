@@ -1,3 +1,5 @@
+[Home](https://github.com/theoeif/zigzag/wiki)
+
 ### For Users
 - [[Create an account]]  
 - [[Create a Circle]]  
