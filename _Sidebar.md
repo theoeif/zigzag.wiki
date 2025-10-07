@@ -1,9 +1,9 @@
 ### For Users
-[[Create an account]]
-[[Create a Circle]]
-[[Find your friends!]]
+- [[Create an account]]  
+- [[Create a Circle]]  
+- [[Find your friends!]]  
 
 ### For Developpers
-[[Setting Up your environment]]
-[[Launch the servers]]
-[[SetUp a PostgreSQL DB]]
+- [[Setting Up your environment]]  
+- [[Launch the servers]]  
+- [[SetUp a PostgreSQL DB]]  
