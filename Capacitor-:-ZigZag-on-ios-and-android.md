@@ -4,7 +4,7 @@ Rq : tested only for ios.
 
 ## Quick recap 
 
-Commandes Backend
+### Commandes Backend
    ```bash
 cd BACKEND/zigzag
 python manage.py runserver 0.0.0.0:8000
@@ -16,26 +16,33 @@ npm run build
    ```
 => dist file
 
-Commandes Capacitor
-`# Ajouter la plateforme iOS`
-`npx cap add ios`
+### Commandes Capacitor
 
-`# Synchroniser les fichiers après modifications`
-`npx cap sync`
+   ```bash
+# Ajouter la plateforme iOS
+npx cap add ios
 
-`# Ouvrir Xcode`
-`npx cap open ios`
+# Synchroniser les fichiers après modifications
+npx cap sync
 
-`# Ouvrir Android Studio`
-`npx cap open android`
+# Ouvrir Xcode
+npx cap open ios
 
-`# Lancer avec live reload`
-`npx cap run ios --livereload`
+# Ouvrir Android Studio
+npx cap open android
+
+# Lancer avec live reload
+npx cap run ios --livereload
+   ```
 
 => ios file
 
-Commandes système
-`ipconfig getifaddr en0`
+### Commandes système:
+
+   ```bash
+ipconfig getifaddr en0
+   ```
+
 => find ip address
 
 ## Prérequis
