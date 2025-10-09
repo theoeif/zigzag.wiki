@@ -2,12 +2,12 @@
 
 # FAQ — Vision Overview
 
-## How will people add each other?
+## I. How will people add each other?
 For now, **Circles are progressive** — meaning they grow and connect gradually over time.
 
 ---
 
-## About “I’m looking for” / “I’m offering”
+## II. About “I’m looking for” / “I’m offering”
 
 **Example:**
 > “I’m looking for English lessons” → that’s something more suited for a platform like *Superprof*.
@@ -30,7 +30,7 @@ This happens **through projects**.
 
 ---
 
-## Admin Issues (Circles)
+## III. Admin Issues (Circles)
 
 1. Managing new members
 It’s tricky — people currently have to **request privately to join a Circle** from the creator.  
@@ -57,7 +57,7 @@ Circles should remain **tight-knit cores** where people **collaborate on real pr
 
 ---
 
-## Tags
+## VI. Tags
 Tags are big categories where circles belongs to. 
 (e.g., “1st Circle” : people I know and see ,“2nd Circle” : People I know but don't see anymore)
 - Only **admins** can configure tags. 
