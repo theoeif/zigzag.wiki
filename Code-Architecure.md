@@ -86,7 +86,18 @@ ZIGZAG/
 │
 └── README.md
 
+```
 
+Location | File | Purpose
+-- | -- | --
+BACKEND/events/ | models.py | Event data models
+BACKEND/events/ | views.py | API endpoints
+BACKEND/events/ | urls.py | URL routing
+FRONTEND/src/api/ | api.js | API client functions
+FRONTEND/src/components/ | MarkersMap.jsx | Map with markers component
+FRONTEND/src/config.js | config.js | Contains API key
+
+</div></div>
 
 # ZIGZAG Project Architecture Explanation
 
