@@ -1,6 +1,7 @@
 [Home](https://github.com/theoeif/zigzag/wiki)
 
 ### For Users
+- [[Overall Design]] 
 - [[Create an account]]  
 - [[Create a Circle]]  
 - [[Find your friends!]]  
