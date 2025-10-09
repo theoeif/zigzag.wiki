@@ -100,7 +100,8 @@ FRONTEND/src/components/ | MarkersMap.jsx | Map with markers component
 FRONTEND/src/config.js | config.js | Contains API key
 
 </div></div>
-
+One short sentence : 
+From the Event table in models.py, I build a ViewSet in views.py that I serialize through serializers.py and expose via urls.py, then this route is called by api.js which is consumed by React components.
 
 # ZIGZAG Project Architecture Explanation
 
@@ -203,10 +204,6 @@ FRONTEND/src/config.js | config.js | Contains API key
 - Backend `/api/events/markers/` returns filtered event data
 - Map displays markers with event details
 - `MapContext` maintains map position state
-
-
-One short sentence : 
-From the Event table in models.py, I build a ViewSet in views.py that I serialize through serializers.py and expose via urls.py, then this route is called by api.js which is consumed by React components.
 
 ## Frontend Components
 
