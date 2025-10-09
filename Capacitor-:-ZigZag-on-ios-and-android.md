@@ -1,4 +1,4 @@
-# CAPACITOR TUTORIAL - ZIGZAG App
+# Capacitor tutorial - ZIGZAG App
 
 Note: tested only for iOS.
 
