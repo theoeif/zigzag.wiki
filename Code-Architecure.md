@@ -25,14 +25,14 @@ ZIGZAG/
 │       ├── vite.config.js
 │       ├── eslint.config.js
 │       ├── capacitor.config.json
-│       ├── manifest.json
+│       ├── manifest.json            # to make PWA application
 │       ├── index.html
 │       ├── src/
 │       │   ├── main.jsx
 │       │   ├── App.jsx
 │       │   ├── api/
 │       │   │   └── api.js
-│       │   ├── contexts/
+│       │   ├── contexts/            
 │       │   │   ├── AuthProvider.jsx
 │       │   │   ├── MapContext.jsx
 │       │   │   └── Callback.jsx
