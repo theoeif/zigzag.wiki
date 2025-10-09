@@ -11,3 +11,4 @@
 - [[Launch the servers]]  
 - [[SetUp a PostgreSQL DB]]  
 - [[Using pre-commit hooks]]
+- [[Code Architecure]]
