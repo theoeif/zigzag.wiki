@@ -39,8 +39,6 @@ While invitations make sense, they also **complicate the UI**. Rules will change
 **Problem:**  
 If Circle names are visible publicly, it could lead to unwanted exposure.
 
----
-
 2. Adding members to Circles
 Right now, **only the creator** can add new members.  
 But maybe *any member* could add others to help Circles grow faster (→ shared Circle).
@@ -48,7 +46,6 @@ But maybe *any member* could add others to help Circles grow faster (→ shared 
 **Trade-off:**
 - ✅ **Pros:** Network grows quickly (e.g., like “Carnot”).  
 - ❌ **Cons:** Can become chaotic — not ideal for small, focused groups (e.g., “Sunday climbers”).
-
 
 3. Changing Circle Names
 Only the **creator** should be allowed to change the Circle’s name.  
