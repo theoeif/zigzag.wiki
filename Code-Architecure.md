@@ -6,89 +6,85 @@ ZIGZAG/
 │       ├── db.sqlite3               # SQLite database
 │       ├── manage.py                # Django management script
 │       ├── events/                  # Events Django app
-│       │   ├── **models.py**        # **Event data models**
-│       │   ├── **views.py**         # **API endpoints**
-│       │   ├── serializers.py       # Data serialization
-│       │   ├── **urls.py**          # **URL routing**
-│       │   ├── admin.py             # Admin interface
+│       │   ├── models.py
+│       │   ├── views.py
+│       │   ├── serializers.py
+│       │   ├── urls.py
+│       │   ├── admin.py
 │       │   └── migrations/          # Database migrations
 │       └── zigzag/                  # Django settings
-│           ├── settings.py          # Project configuration
-│           ├── urls.py              # Main URL routing
-│           ├── wsgi.py              # WSGI configuration
-│           └── asgi.py              # ASGI configuration
-│
+│           ├── settings.py
+│           ├── urls.py
+│           ├── wsgi.py
+│           └── asgi.py
 │
 ├── FRONTEND/                        # React + Capacitor Mobile App
 │   └── zigzag/                      # React application
-│       ├── package.json             # Node.js dependencies
-│       ├── vite.config.js           # Vite build configuration
-│       ├── eslint.config.js         # ESLint configuration
-│       ├── capacitor.config.json    # Capacitor mobile config to transfer the app to ios
-│       ├── manifest.json            # PWA manifest
-│       ├── index.html               # Main HTML entry point
-│       ├── src/                     # Source code
-│       │   ├── main.jsx             # App entry point
-│       │   ├── App.jsx              # Main app component
-│       │   ├── api/                 # API integration
-│       │   │   └── **api.js**       # **API client functions**
-│       │   ├── contexts/            # React contexts
-│       │   │   ├── AuthProvider.jsx # Authentication context
-│       │   │   ├── MapContext.jsx   # Map state context
-│       │   │   └── Callback.jsx     # Auth callback handler
-│       │   ├──  components/          # React component library
-│       │   │   ├── Circles/         # Circle management components
+│       ├── package.json
+│       ├── vite.config.js
+│       ├── eslint.config.js
+│       ├── capacitor.config.json
+│       ├── manifest.json
+│       ├── index.html
+│       ├── src/
+│       │   ├── main.jsx
+│       │   ├── App.jsx
+│       │   ├── api/
+│       │   │   └── api.js
+│       │   ├── contexts/
+│       │   │   ├── AuthProvider.jsx
+│       │   │   ├── MapContext.jsx
+│       │   │   └── Callback.jsx
+│       │   ├── components/
+│       │   │   ├── Circles/
 │       │   │   │   ├── Circle.module.css
 │       │   │   │   ├── CircleDetailsView.jsx
 │       │   │   │   ├── CirclesSidebar.jsx
 │       │   │   │   ├── MainCircles.jsx
 │       │   │   │   └── UserProfileView.jsx
-│       │   │   ├── EventViewMap/    # Event viewing components
+│       │   │   ├── EventViewMap/
 │       │   │   │   ├── DirectEventLinkView.jsx
-│       │   │   │   └── EventView/
-│       │   │   │       └── EventView.jsx
-│       │   │   ├── FilterMenu/      # Event filtering interface
+│       │   │   │   └── EventView/EventView.jsx
+│       │   │   ├── FilterMenu/
 │       │   │   │   ├── FilterMenu.jsx
 │       │   │   │   └── Geosearch.jsx
-│       │   │   ├── Header/          # App header component
-│       │   │   │   └── Header.jsx
-│       │   │   ├── LeftMenu/        # Navigation sidebar
-│       │   │   │   └── LeftMenu.jsx
-│       │   │   ├── Login/           # Authentication components
+│       │   │   ├── Header/Header.jsx
+│       │   │   ├── LeftMenu/LeftMenu.jsx
+│       │   │   ├── Login/
 │       │   │   │   ├── AccountCreation.jsx
 │       │   │   │   ├── Login.jsx
 │       │   │   │   └── Login.module.css
-│       │   │   ├── Map/             # Map visualization
-│       │   │   │   └── Map.jsx
-│       │   │   ├── **MarkersMap.jsx**   # **Map with markers component**
-│       │   │   ├── Profile/         # User profile management
+│       │   │   ├── Map/Map.jsx
+│       │   │   ├── MarkersMap.jsx
+│       │   │   ├── Profile/
 │       │   │   │   ├── AddAddressPopup.jsx
 │       │   │   │   ├── AddressItem.jsx
 │       │   │   │   ├── Profile.jsx
 │       │   │   │   ├── Profile.module.css
 │       │   │   │   ├── ProfileItem.jsx
 │       │   │   │   └── ProfilePage.jsx
-│       │   │   ├── Project/         # Event management
+│       │   │   ├── Project/
 │       │   │   │   ├── CircleMembersPopup.jsx
 │       │   │   │   ├── CreateEventForm.jsx
 │       │   │   │   ├── EditEventForm.jsx
 │       │   │   │   ├── EventCard.jsx
 │       │   │   │   ├── Project.jsx
 │       │   │   │   └── Project.module.css
-│       │   │   └── TimelineBar/     # Timeline interface
+│       │   │   └── TimelineBar/
 │       │   │       ├── TimelineBar.jsx
 │       │   │       ├── TimelineBarMobile.jsx
 │       │   │       ├── TimelineToggle.jsx
 │       │   │       └── TimelineToggle.module.css
-│       │   ├── assets/              # Static assets
-│       │   │   ├── customMarkers.jsx # Map markers
-│       │   │   └── marker.png       # Marker images
-│       │   └── **config.js **       # **API-KEY required**
-│       ├── public/                  # Public static assets
-│          ├── marker.png            # Public marker image for PWA
-│          └── vite.svg              # Vite logo
+│       │   ├── assets/
+│       │   │   ├── customMarkers.jsx
+│       │   │   └── marker.png
+│       │   └── config.js
+│       ├── public/
+│       │   ├── marker.png
+│       │   └── vite.svg
 │
-└── README.md                        # Project documentation
+└── README.md
+
 
 
 # ZIGZAG Project Architecture Explanation
