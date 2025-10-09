@@ -88,7 +88,7 @@ ZIGZAG/
 
 ```
 
-# Key file
+# Key files
 
 Location | File | Purpose
 -- | -- | --
@@ -100,6 +100,7 @@ FRONTEND/src/components/ | MarkersMap.jsx | Map with markers component
 FRONTEND/src/config.js | config.js | Contains API key
 
 </div></div>
+
 
 # ZIGZAG Project Architecture Explanation
 
@@ -203,3 +204,40 @@ FRONTEND/src/config.js | config.js | Contains API key
 - Map displays markers with event details
 - `MapContext` maintains map position state
 
+
+One short sentence : 
+From the Event table in models.py, I build a ViewSet in views.py that I serialize through serializers.py and expose via urls.py, then this route is called by api.js which is consumed by React components.
+
+## Frontend Components
+
+## Frontend Components
+
+| Component | Purpose | Key Features |
+|-----------|---------|--------------|
+| **EventCard** | Card component for displaying event details | Event details display, edit/delete actions, circle management, date/time formatting |
+| **Project** | Main page for event management and creation | Event listing, CRUD operations, circle filtering, management mode toggle |
+| **EventView** | Viewing individual events through direct access on the map | Direct event access, map integration, invitation handling, event details |
+| **DirectEventLinkView** | Direct event link access component | Event link handling, invitation processing, direct navigation |
+| **MarkersMap** | Renders the interactive map with event markers | Map visualization, marker rendering, location services, event clustering |
+| **Map** | Core map component | Map rendering, location services, basic map functionality |
+| **CreateEventForm** | Handles event creation | Event form, address selection, circle assignment, validation |
+| **EditEventForm** | Manages event updates | Event editing, pre-filled forms, update operations |
+| **CircleMembersPopup** | Popup for managing circle members | Member listing, member management, circle member operations |
+| **CirclesSidebar** | Manages user circles | Circle listing, member management, circle creation |
+| **MainCircles** | Main circles management page | Circle overview, circle operations, circle management interface |
+| **CircleDetailsView** | Detailed view of a specific circle | Circle details, member list, circle information display |
+| **UserProfileView** | User profile display component | User information, profile display, user details |
+| **Profile** | Handles user account settings | User profile management, address management, preferences |
+| **ProfilePage** | Main profile page component | Profile overview, settings access, profile management |
+| **ProfileItem** | Individual profile item component | Profile item display, item-specific actions |
+| **AddAddressPopup** | Popup for adding new addresses | Address form, address validation, address creation |
+| **AddressItem** | Individual address display component | Address display, address actions, address management |
+| **TimelineBar** | Provides date filtering controls | Date range selection, timeline navigation, filtering |
+| **TimelineBarMobile** | Mobile version of timeline bar | Mobile-optimized timeline controls, responsive design |
+| **TimelineToggle** | Toggle component for timeline controls | Timeline state management, toggle functionality |
+| **FilterMenu** | Event filtering interface | Search, filters, category selection, filtering options |
+| **Geosearch** | Geographic search component | Location-based search, address search, geocoding |
+| **Header** | App header component | Navigation, user menu, app branding, header controls |
+| **LeftMenu** | Navigation sidebar | Main navigation, menu items, responsive design, sidebar controls |
+| **Login** | User authentication component | User login form, authentication handling |
+| **AccountCreation** | User registration component | User registration form, account creation, signup process |
