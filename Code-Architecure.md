@@ -1,3 +1,4 @@
+```bash
 ZIGZAG/
 ├── BACKEND/                         # Django REST API Backend
 │   ├── pyproject.toml               # Python dependencies
