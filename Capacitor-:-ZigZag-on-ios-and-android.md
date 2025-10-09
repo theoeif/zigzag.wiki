@@ -2,7 +2,7 @@
 
 Rq : tested only for ios.
 
-## Quick recap 
+## I. Quick recap 
 
 ### Commandes Backend
    ```bash
@@ -45,13 +45,13 @@ ipconfig getifaddr en0
 
 => find ip address
 
-## Prérequis
+## II. Prérequis
 
 - **Xcode** installé sur macOS
 - **Node.js** et **npm** installés
 - **Python** et **Django** pour le backend
 
-## Configuration du Firewall macOS
+## III. Configuration du Firewall macOS
 
 1. Ouvrir **Préférences Système** > **Réseau** > **Pare-feu**
 2. Désactiver le pare-feu temporairement pour les tests
@@ -61,7 +61,7 @@ ipconfig getifaddr en0
    ```
    Exemple de résultat : `192.168.1.13`
 
-## Configuration du Backend Django
+## VI. Configuration du Backend Django
 
 1. Naviguer vers le dossier backend :
    ```bash
@@ -78,7 +78,7 @@ ipconfig getifaddr en0
    python manage.py runserver 0.0.0.0:8000
    ```
 
-## Configuration du Frontend Vite
+## V. Configuration du Frontend Vite
 
 1. Naviguer vers le dossier frontend :
    ```bash
@@ -90,13 +90,13 @@ ipconfig getifaddr en0
    const API_URL = 'http://192.168.1.13:8000/api/';
    ```
 
-3. Construire l'application :
+3. VI. Construire l'application :
    ```bash
    npm run build
    ```
    Ceci crée le dossier `dist/` avec les fichiers optimisés.
 
-## Configuration de Capacitor
+## VII. Configuration de Capacitor
 
 1. Ajouter la plateforme iOS :
    ```bash
@@ -129,7 +129,7 @@ ipconfig getifaddr en0
    npx cap open ios
    ```
 
-## Configuration dans Xcode
+## VIII. Configuration dans Xcode
 
 1. **Sélectionner le projet** dans le navigateur de gauche
 2. **Onglet "Signing & Capabilities"** :
@@ -145,7 +145,7 @@ ipconfig getifaddr en0
 
 5. **Cliquer sur le bouton "Run"** (▶️) ou appuyer sur `Cmd + R`
 
-## Configuration Android (Bonus)
+## IX. Configuration Android (Bonus)
 
 Pour Android 15, ajouter dans `capacitor.config.json` :
 ```json
@@ -157,7 +157,7 @@ Pour Android 15, ajouter dans `capacitor.config.json` :
 }
 ```
 
-## Gestion de la Safe Area
+## X. Gestion de la Safe Area
 
 Capacitor gère automatiquement la **safe area** des iPhones (notch, Dynamic Island) grâce à la propriété :
 ```json
@@ -168,29 +168,7 @@ Capacitor gère automatiquement la **safe area** des iPhones (notch, Dynamic Isl
 }
 ```
 
-## Commandes utiles
-
-- **Synchroniser après modifications** :
-  ```bash
-  npx cap sync
-  ```
-
-- **Ouvrir Xcode** :
-  ```bash
-  npx cap open ios
-  ```
-
-- **Ouvrir Android Studio** :
-  ```bash
-  npx cap open android
-  ```
-
-- **Voir les logs** :
-  ```bash
-  npx cap run ios --livereload
-  ```
-
-## Dépannage
+## X. Dépannage
 
 1. **Erreur de connexion API** : Vérifier que l'adresse IP est correcte et que le pare-feu est désactivé
 2. **Erreur de signature** : Vérifier que votre compte Apple ID est configuré dans Xcode
