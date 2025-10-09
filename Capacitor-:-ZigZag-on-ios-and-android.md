@@ -1,43 +1,43 @@
-# TUTO CAPACITOR - ZIGZAG App
+# CAPACITOR TUTORIAL - ZIGZAG App
 
-Rq : tested only for ios.
+Note: tested only for iOS.
 
 ## I. Quick recap 
 
-### Commandes Backend
+### Backend Commands
    ```bash
 cd BACKEND/zigzag
 python manage.py runserver 0.0.0.0:8000
    ```
-Commandes Frontend
+Frontend Commands
    ```bash
 cd FRONTEND/zigzag
 npm run build
    ```
 => dist file
 
-### Commandes Capacitor
+### Capacitor Commands
 
    ```bash
-# Ajouter la plateforme iOS
+# Add iOS platform
 npx cap add ios
 
-# Synchroniser les fichiers après modifications
+# Sync files after modifications
 npx cap sync
 
-# Ouvrir Xcode
+# Open Xcode
 npx cap open ios
 
-# Ouvrir Android Studio
+# Open Android Studio
 npx cap open android
 
-# Lancer avec live reload
+# Run with live reload
 npx cap run ios --livereload
    ```
 
 => ios file
 
-### Commandes système:
+### System Commands:
 
    ```bash
 ipconfig getifaddr en0
@@ -45,71 +45,78 @@ ipconfig getifaddr en0
 
 => find ip address
 
-## II. Prérequis
+## II. Prerequisites
 
-- **Xcode** installé sur macOS
-- **Node.js** et **npm** installés
-- **Python** et **Django** pour le backend
+- **Xcode** installed on macOS
+- **Node.js** and **npm** installed
+- **Python** and **Django** for the backend
 
-## III. Configuration du Firewall macOS
+## III. macOS Firewall Configuration
 
-1. Ouvrir **Préférences Système** > **Réseau** > **Pare-feu**
-2. Désactiver le pare-feu temporairement pour les tests
-3. Obtenir l'adresse IP de votre Mac :
+1. Open **System Preferences** > **Network** > **Firewall**
+2. Temporarily disable the firewall for testing
+3. Get your Mac's IP address :
    ```bash
    ipconfig getifaddr en0
    ```
-   Exemple de résultat : `192.168.1.13`
+   Example result: `192.168.1.13`
 
-## VI. Configuration du Backend Django
+## IV. Django Backend Configuration
 
-1. Naviguer vers le dossier backend :
+1. Navigate to the backend folder :
    ```bash
    cd BACKEND/zigzag
    ```
 
-2. Modifier le fichier `settings.py` pour ajouter votre adresse IP :
+2. Modify the `settings.py` file to add your IP address :
    ```python
    ALLOWED_HOSTS = ['localhost', '127.0.0.1', '192.168.1.13']
    ```
 
-3. Démarrer le serveur Django :
+3. Start the Django server :
    ```bash
    python manage.py runserver 0.0.0.0:8000
    ```
 
-## V. Configuration du Frontend Vite
+## V. Vite Frontend Configuration
 
-1. Naviguer vers le dossier frontend :
+1. Navigate to the frontend folder :
    ```bash
    cd FRONTEND/zigzag
    ```
 
-2. Modifier l'URL de l'API dans `src/api/api.js` :
+2. Modify the API URL in `src/api/api.js` :
    ```javascript
    const API_URL = 'http://192.168.1.13:8000/api/';
    ```
 
-3. VI. Construire l'application :
+3. Build the application :
    ```bash
    npm run build
    ```
-   Ceci crée le dossier `dist/` avec les fichiers optimisés.
+   This creates the `dist/` folder with optimized files.
 
-## VII. Configuration de Capacitor
+## VI. Capacitor Configuration
 
-1. Ajouter la plateforme iOS :
+1. Add iOS platform :
    ```bash
    npx cap add ios
    ```
-   Ceci crée le dossier `ios/` avec la configuration Xcode.
+   This creates the `ios/` folder with Xcode configuration.
 
-2. Modifier le fichier `capacitor.config.json` :
+2. Modify the `capacitor.config.json` file :
    ```json
    {
-     "appId": "com.votreentreprise.zigzag",
+     "appId": "com.yourcompany.zigzag",
      "appName": "ZIGZAG",
      "webDir": "dist",
+     "plugins": {
+          "StatusBar": {
+          "overlaysWebView": false,
+          "style": "DARK",
+          "backgroundColor": "#2d6a4f"
+          }
+      },
      "server": {
        "androidScheme": "https"
      },
@@ -119,35 +126,35 @@ ipconfig getifaddr en0
    }
    ```
 
-3. Synchroniser les fichiers :
+3. Sync files :
    ```bash
    npx cap sync
    ```
 
-4. Ouvrir Xcode :
+4. Open Xcode :
    ```bash
    npx cap open ios
    ```
 
-## VIII. Configuration dans Xcode
+## VII. Xcode Configuration
 
-1. **Sélectionner le projet** dans le navigateur de gauche
-2. **Onglet "Signing & Capabilities"** :
-   - Cocher "Automatically manage signing"
-   - Sélectionner votre **Team** (votre compte Apple ID)
-   - Entrer votre **Bundle Identifier** unique (ex: `com.votreentreprise.zigzag`)
+1. **Select the project** in the left navigator
+2. **"Signing & Capabilities" tab** :
+   - Check "Automatically manage signing"
+   - Select your **Team** (your Apple ID account)
+   - Enter your unique **Bundle Identifier** (e.g. `com.yourcompany.zigzag`)
 
-3. **Entrer votre mot de passe Mac** plusieurs fois si demandé
+3. **Enter your Mac password** multiple times if prompted
 
-4. **Sélectionner la destination** :
-   - **Simulateur iOS** pour tester sur l'émulateur
-   - **iPhone physique** connecté via USB pour tester sur l'appareil
+4. **Select the destination** :
+   - **iOS Simulator** to test on the emulator
+   - **Physical iPhone** connected via USB to test on the device
 
-5. **Cliquer sur le bouton "Run"** (▶️) ou appuyer sur `Cmd + R`
+5. **Click the "Run" button** (▶️) or press `Cmd + R`
 
-## IX. Configuration Android (Bonus)
+## VIII. Android Configuration (Bonus)
 
-Pour Android 15, ajouter dans `capacitor.config.json` :
+For Android 15, add in `capacitor.config.json` :
 ```json
 {
   "android": {
@@ -156,10 +163,12 @@ Pour Android 15, ajouter dans `capacitor.config.json` :
   }
 }
 ```
+[Ressources for Android 15 and overlaysWebView](https://github.com/ionic-team/capacitor/issues/7846)
 
-## X. Gestion de la Safe Area
 
-Capacitor gère automatiquement la **safe area** des iPhones (notch, Dynamic Island) grâce à la propriété :
+## IX. Safe Area Management
+
+Capacitor automatically manages the **safe area** of iPhones (notch, Dynamic Island) thanks to the property :
 ```json
 {
   "ios": {
@@ -168,15 +177,15 @@ Capacitor gère automatiquement la **safe area** des iPhones (notch, Dynamic Isl
 }
 ```
 
-## X. Dépannage
+## X. Troubleshooting
 
-1. **Erreur de connexion API** : Vérifier que l'adresse IP est correcte et que le pare-feu est désactivé
-2. **Erreur de signature** : Vérifier que votre compte Apple ID est configuré dans Xcode
-3. **App ne se lance pas** : Vérifier que `npm run build` a bien créé le dossier `dist/`
+1. **API connection error** : Check that the IP address is correct and that the firewall is disabled
+2. **Signing error** : Check that your Apple ID account is configured in Xcode
+3. **App doesn't launch** : Check that `npm run build` properly created the `dist/` folder
 
-## Notes importantes
+## Important Notes
 
-- Toujours faire `npm run build` avant `npx cap sync`
-- L'adresse IP peut changer, la mettre à jour si nécessaire
-- Pour la production, utiliser des URLs HTTPS
-- Tester sur un appareil physique pour les fonctionnalités natives
+- Always run `npm run build` before `npx cap sync`
+- The IP address may change, update it if necessary
+- For production, use HTTPS URLs
+- Test on a physical device for native functionality
