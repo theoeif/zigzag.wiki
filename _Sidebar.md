@@ -12,3 +12,4 @@
 - [[SetUp a PostgreSQL DB]]  
 - [[Using pre-commit hooks]]
 - [[Code Architecure]]
+- [[Capacitor : ZigZag on ios and android]]
