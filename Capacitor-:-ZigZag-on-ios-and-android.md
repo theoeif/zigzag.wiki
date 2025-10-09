@@ -2,6 +2,42 @@
 
 Rq : tested only for ios.
 
+## Quick recap 
+
+Commandes Backend
+   ```bash
+cd BACKEND/zigzag
+python manage.py runserver 0.0.0.0:8000
+   ```
+Commandes Frontend
+   ```bash
+cd FRONTEND/zigzag
+npm run build
+   ```
+=> dist file
+
+Commandes Capacitor
+`# Ajouter la plateforme iOS`
+`npx cap add ios`
+
+`# Synchroniser les fichiers après modifications`
+`npx cap sync`
+
+`# Ouvrir Xcode`
+`npx cap open ios`
+
+`# Ouvrir Android Studio`
+`npx cap open android`
+
+`# Lancer avec live reload`
+`npx cap run ios --livereload`
+
+=> ios file
+
+Commandes système
+`ipconfig getifaddr en0`
+=> find ip address
+
 ## Prérequis
 
 - **Xcode** installé sur macOS
@@ -158,4 +194,4 @@ Capacitor gère automatiquement la **safe area** des iPhones (notch, Dynamic Isl
 - Toujours faire `npm run build` avant `npx cap sync`
 - L'adresse IP peut changer, la mettre à jour si nécessaire
 - Pour la production, utiliser des URLs HTTPS
-- Tester sur un appareil physique pour les fonctionnalités natives (caméra, géolocalisation, etc.)
+- Tester sur un appareil physique pour les fonctionnalités natives
