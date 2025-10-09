@@ -88,6 +88,8 @@ ZIGZAG/
 
 ```
 
+Key file
+
 Location | File | Purpose
 -- | -- | --
 BACKEND/events/ | models.py | Event data models
