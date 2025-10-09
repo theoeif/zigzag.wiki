@@ -44,7 +44,7 @@ Right now, **only the creator** can add new members.
 But maybe *any member* could add others to help Circles grow faster (→ shared Circle).
 
 **Trade-off:**
-- ✅ **Pros:** Network grows quickly (e.g., like “Carnot”).  
+- ✅ **Pros:** Network grows quickly (e.g., like “High School”).  
 - ❌ **Cons:** Can become chaotic — not ideal for small, focused groups (e.g., “Sunday climbers”).
 
 3. Changing Circle Names
