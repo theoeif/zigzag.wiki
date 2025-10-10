@@ -11,5 +11,9 @@
 - [[Launch the servers]]  
 - [[SetUp a PostgreSQL DB]]  
 - [[Using pre-commit hooks]]
-- [[Code Architecure]]
 - [[Capacitor : ZigZag on ios and android]]
+
+### For the Code
+- [[General overview]]
+- [[Code Architecure]]
+
