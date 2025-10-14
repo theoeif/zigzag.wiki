@@ -13,7 +13,7 @@
 - [[Using pre-commit hooks]]
 - [[Capacitor : ZigZag on ios and android]]
 
-### For the Code
+### Code review
 - [[General overview]]
 - [[Code Architecure]]
 
