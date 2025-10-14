@@ -5,6 +5,7 @@ Here you can find practical guide on how to setup a working development, or simp
 ## Content
 
 ### For Users
+- [[Overall design FAQ]]  
 - [[Create an account]]  
 - [[Create a Circle]]  
 - [[Find your friends!]]  
@@ -14,3 +15,9 @@ Here you can find practical guide on how to setup a working development, or simp
 - [[Launch the servers]]  
 - [[SetUp a PostgreSQL DB]]  
 - [[Using pre-commit hooks]]
+- [[Capacitor : ZigZag on ios and android]]
+- [[Using pre-commit hooks]]
+
+### Code Review
+- [[General overview]]  
+- [[Code Architecure]]  
