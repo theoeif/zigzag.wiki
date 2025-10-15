@@ -45,6 +45,33 @@ ipconfig getifaddr en0
 
 => find ip address
 
+### Logo :
+
+App icon 
+
+```bash
+cp FRONTEND/zigzag/public/icon-1024.png \
+   FRONTEND/zigzag/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png
+   ```
+
+Splash Screens:
+```bash
+cp FRONTEND/zigzag/public/splash-2732x2732.png \
+   FRONTEND/zigzag/ios/App/App/Assets.xcassets/Splash.imageset/splash-2732x2732.png
+
+cp FRONTEND/zigzag/public/splash-2732x2732-2x.png \
+   FRONTEND/zigzag/ios/App/App/Assets.xcassets/Splash.imageset/splash-2732x2732-1.png
+
+cp FRONTEND/zigzag/public/splash-2732x2732-3x.png \
+   FRONTEND/zigzag/ios/App/App/Assets.xcassets/Splash.imageset/splash-2732x2732-2.png
+```
+ Then sync with capacitor 
+
+```bash
+cd FRONTEND/zigzag
+npx cap sync ios
+```
+
 ## II. Prerequisites
 
 - **Xcode** installed on macOS
