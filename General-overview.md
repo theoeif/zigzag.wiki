@@ -51,10 +51,9 @@ The ZIGZAG application is a **social event mapping platform** where users can:
 - **Permissions:** Event editor enforces creator-only edit/delete permissions  
 - **Responsive Design:** Mobile-friendly with drawer navigation and responsive layouts  
 
-### #5. File Structure & Organization
-Complete directory structure for both backend and frontend with all necessary files
+The base maps are vector tiles served by MapTiler. To render those tiles in Leaflet, we use MapLibre GL Leaflet (@maplibre/maplibre-gl-leaflet), a binding that connects MapLibre GL JS to the familiar Leaflet API. This binding was originally developed for Mapbox (mapbox-gl-leaflet) and later migrated to MapLibre after Mapbox changed its license. Finally, leaflet.markercluster is used to group markers efficiently and keep the map readable at different zoom levels.
 
-### #6. Configuration Requirements
+### #5. Configuration Requirements
 - API keys integration (MapTiler, OpenCage geocoding)
 - Hosting options (CORS, JWT config, database)
 - Mobile optimization (Vite, Capacitor for mobile)
