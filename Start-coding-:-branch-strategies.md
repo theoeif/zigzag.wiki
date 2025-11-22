@@ -1,8 +1,8 @@
-# Deployment Strategy: Safe Multi-Step Release with Backward Compatibility
+# Deployment Strategy with Backward Compatibility
 
 ## Context
-app ios needs to continue working with new feature that impact backend. 
-complete rollback on db migrations is generally not advised. Thus you can rollback the code but not the database.
+App ios needs to continue working with new feature that impact backend. 
+Complete rollback with db migrations is generally not advised. Thus you can rollback the code but not the database.
 
 ## Purpose
 Introduce new database schema and backend features without breaking existing clients.  
