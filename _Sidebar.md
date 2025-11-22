@@ -10,7 +10,6 @@
 - [[Setting Up your environment]]  
 - [[Launch the servers]]
 - [[Start coding : branch strategies]]
-  
 - [[SetUp a PostgreSQL DB]]  
 - [[Using pre-commit hooks]]
 - [[Capacitor : ZigZag on ios and android]]
